@@ -127,7 +127,7 @@ async function confirmarEntrada() {
   try {
     await stockService.registrarEntrada(insumoEntrada.value.id, {
       cantidad:     Number(cantidadEntrada.value),
-      nota:         notaEntrada.value     || undefined,
+      descripcion:  notaEntrada.value || undefined,
       proveedorId:  proveedorEntrada.value ? Number(proveedorEntrada.value) : undefined,
     })
     await insumoStore.fetchInsumos()
